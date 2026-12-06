@@ -30,7 +30,6 @@
 
 					refState.didObserve = ent.isIntersecting;
 					refState.at = Date.now();
-					console.log({ ...refState }, entry.name);
 					const timeout = setTimeout(() => {
 						timeouts = timeouts.filter((t) => t !== timeout);
 						if (refState.at < 1000) return;

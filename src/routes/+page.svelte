@@ -31,7 +31,7 @@
 </svelte:head>
 
 <div class="relative font-normal text-xl text-white">
-	<div class="relative top-[256px] flex justify-center pt-4 md:top-[396px]">
+	<div class="relative top-[156px] sm:top-[256px] flex justify-center pt-4 md:top-[396px] bg-darkbg">
 		<div class="container max-w-5xl px-8 py-8 pt-4 md:pt-8">
 			<div class="z-10 bg-darkbg">
 				<Intro />
