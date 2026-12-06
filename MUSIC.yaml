@@ -1672,11 +1672,11 @@
     - DUBSTEP
     - HYPERPOP
   example: https://bandcamp.com/EmbeddedPlayer/track=2358235078/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-- name: AXYL • HALCYON
-    tags:
-    - ELECTRONIC
-    - EDM
-    - FUTURE BASS
-    - ELECTRO PUNK
-    - PUNK
+- name: "AXYL • HALCYON"
+  tags:
+  - ELECTRONIC
+  - EDM
+  - FUTURE BASS
+  - ELECTRO PUNK
+  - PUNK
   example: https://bandcamp.com/EmbeddedPlayer/album=1483426123/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
