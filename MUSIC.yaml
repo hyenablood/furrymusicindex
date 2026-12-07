@@ -1720,22 +1720,26 @@
     - MULTIGENRE
   example: https://bandcamp.com/EmbeddedPlayer/album=1957517893/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: COMMON DAYS
+  tags:
     - INDIE
     - SINGER-SONGWRITER
   example: https://bandcamp.com/EmbeddedPlayer/track=2892498577/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: SENTINELS OF THE ARCTIC
+  tags:
     - AMBIENT
     - ELECTRONIC
     - AMBIENT ELECTRONIC
     - DRONE
   example: https://bandcamp.com/EmbeddedPlayer/album=2575972632/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: GATEHOUSE
+  tags:
     - AMBIENT
     - DUNGEON SYNTH
     - FANTASY AMBIENT
     - GARDEN SYNTH
   example: https://bandcamp.com/EmbeddedPlayer/album=66792640/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: COOKIE HEART
+  tags:
     - ELECTRONIC
     - EXPERIMENTAL
     - DRONE
@@ -1748,7 +1752,8 @@
     - JUNGLE
     - BREAKBEAT HARDCORE
   example: https://bandcamp.com/EmbeddedPlayer/album=3760372108/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-  - name: KITTENHOUSE
+- name: KITTENHOUSE
+  tags:
     - ELECTRONIC
     - DRUM AND BASS
     - HOUSE
@@ -1757,6 +1762,7 @@
     - TRANCE
   example: https://bandcamp.com/EmbeddedPlayer/album=2716277804/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: GATERROR
+  tags:
     - ELECTRONIC
     - GABBER
     - JUNGLE
@@ -1766,4 +1772,3 @@
     - GABBERVIOLENCE
     - BREAKCORE
   example: https://bandcamp.com/EmbeddedPlayer/album=3370317776/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-  
