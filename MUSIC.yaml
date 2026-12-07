@@ -1723,3 +1723,47 @@
     - INDIE
     - SINGER-SONGWRITER
   example: https://bandcamp.com/EmbeddedPlayer/track=2892498577/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SENTINELS OF THE ARCTIC
+    - AMBIENT
+    - ELECTRONIC
+    - AMBIENT ELECTRONIC
+    - DRONE
+  example: https://bandcamp.com/EmbeddedPlayer/album=2575972632/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: GATEHOUSE
+    - AMBIENT
+    - DUNGEON SYNTH
+    - FANTASY AMBIENT
+    - GARDEN SYNTH
+  example: https://bandcamp.com/EmbeddedPlayer/album=66792640/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: COOKIE HEART
+    - ELECTRONIC
+    - EXPERIMENTAL
+    - DRONE
+    - NEOCLASSICAL
+    - NEW AGE
+  example: https://bandcamp.com/EmbeddedPlayer/album=2529280613/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: DEMIFIEND
+    - ELECTRONIC
+    - HARDSTEP
+    - JUNGLE
+    - BREAKBEAT HARDCORE
+  example: https://bandcamp.com/EmbeddedPlayer/album=3760372108/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+  - name: KITTENHOUSE
+    - ELECTRONIC
+    - DRUM AND BASS
+    - HOUSE
+    - HYPERPOP
+    - TECHNO
+    - TRANCE
+  example: https://bandcamp.com/EmbeddedPlayer/album=2716277804/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: GATERROR
+    - ELECTRONIC
+    - GABBER
+    - JUNGLE
+    - SPEEDCORE
+    - TERRORCORE
+    - NOISE
+    - GABBERVIOLENCE
+    - BREAKCORE
+  example: https://bandcamp.com/EmbeddedPlayer/album=3370317776/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+  
