@@ -1724,6 +1724,15 @@
     - INDIE
     - SINGER-SONGWRITER
   example: https://bandcamp.com/EmbeddedPlayer/track=2892498577/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+
+
+
+
+- name: COMMON DAYS
+  tags:
+    - INDIE
+    - SINGER-SONGWRITER
+  example: https://bandcamp.com/EmbeddedPlayer/track=2892498577/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: SENTINELS OF THE ARCTIC
   tags:
     - AMBIENT
