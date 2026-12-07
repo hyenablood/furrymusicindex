@@ -1680,3 +1680,12 @@
   - ELECTRO PUNK
   - PUNK
   example: https://bandcamp.com/EmbeddedPlayer/album=1483426123/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: THISTLE!
+  tags:
+    - ELECTRONIC
+    - AMBIENT
+    - LOFI
+    - DOWNTEMPO
+    - CHILLOUT
+    - SYNTHWAVE
+  example: https://bandcamp.com/EmbeddedPlayer/album=3365007250/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
