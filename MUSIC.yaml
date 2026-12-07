@@ -1689,3 +1689,31 @@
     - CHILLOUT
     - SYNTHWAVE
   example: https://bandcamp.com/EmbeddedPlayer/album=3365007250/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SUNDAE WUZ
+  tags:
+    - ELECTRONIC
+    - AMBIENT
+    - INDUSTRIAL
+    - NOISE
+    - TECHNO
+    - VAPORWAVE
+  example: https://bandcamp.com/EmbeddedPlayer/album=2179555187/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FOREST AGES
+  tags:
+    - ELECTRONIC
+    - AMBIENT
+    - DUNGEON SYNTH
+    - NEW AGE
+    - CLASSICAL
+  example: https://bandcamp.com/EmbeddedPlayer/album=177822907/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: TANCLA
+  tags:
+    - DIGITAL FUSION
+    - AMBIENT ELECTRONIC
+    - DOWNTEMPO
+    - ELECTRONIC
+    - NEOCLASSICAL
+    - WAVE
+    - FUSION
+    - MULTIGENRE
+  example: https://bandcamp.com/EmbeddedPlayer/album=1957517893/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
