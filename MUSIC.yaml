@@ -1773,3 +1773,38 @@
     - GABBERVIOLENCE
     - BREAKCORE
   example: https://bandcamp.com/EmbeddedPlayer/album=3370317776/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: LILAC ROADKILL
+  tags:
+    - ALTERNATIVE
+    - INDIE POP
+    - INDIE ROCK
+    - NOISE POP
+  example: https://bandcamp.com/EmbeddedPlayer/album=3678052370/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: THE JENDER ETERNAL LIGHT REVUE
+  tags:
+    - ALTERNATIVE
+    - INDIE ROCK
+    - SINGER-SONGWRITER
+  example: https://bandcamp.com/EmbeddedPlayer/album=865132430/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FONS THE BUN
+  tags:
+    - ALTERNATIVE
+    - ALT ROCK
+    - EMO
+    - INDIE PUNK
+    - INDIE ROCK
+    - POST ROCK
+    - SHOEGAZE
+  example: https://bandcamp.com/EmbeddedPlayer/album=858103640/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: EAR PIERCINGS
+  tags:
+    - ALTERNATIVE
+    - PUNK
+    - HARDCORE
+  example: https://bandcamp.com/EmbeddedPlayer/track=3630209504/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: SLUSHEEWOLF2
+  tags:
+    - ELECTRONIC
+    - EXPERIMENTAL
+    - EDM
+  example: https://bandcamp.com/EmbeddedPlayer/track=3681553493/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
