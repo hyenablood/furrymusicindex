@@ -1808,3 +1808,19 @@
     - EXPERIMENTAL
     - EDM
   example: https://bandcamp.com/EmbeddedPlayer/track=3681553493/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: FLORAL TATTOO
+  tags:
+    - PUNK
+    - EMO
+    - INDIE ROCK
+    - PROGRESSIVE ROCK
+    - SPACE ROCK
+    - PSYCHEDELIA
+  example: https://bandcamp.com/EmbeddedPlayer/album=3043561233/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+- name: MOSTLY MAMMALS
+  tags:
+    - ALTERNATIVE
+    - ELECTROPOP
+    - INDIE ROCK
+  example: https://bandcamp.com/EmbeddedPlayer/album=2530743855/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+
