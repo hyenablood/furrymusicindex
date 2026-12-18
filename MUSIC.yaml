@@ -1723,7 +1723,7 @@
   tags:
     - INDIE
     - SINGER-SONGWRITER
-  example: https://bandcamp.com/EmbeddedPlayer/track=2892498577/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
+  example: https://bandcamp.com/EmbeddedPlayer/track=2625623000/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
 - name: SENTINELS OF THE ARCTIC
   tags:
     - AMBIENT
@@ -1831,4 +1831,3 @@
     - SINGER-SONGWRITER
     - INDIE FOLK
   example: https://bandcamp.com/EmbeddedPlayer/album=396796730/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/
-  
