@@ -46,4 +46,7 @@
 	<div class="text-xl font-bold">
 		<a href="https://www.youtube.com/@shufflewuf" target="_blank"> SHUFFLEWUF'S REVIEW YOUTUBE </a>
 	</div>
+	<div class="text-xl font-bold">
+		<a href="https://furry-music.nekoweb.org/" target="_blank"> FURRY MUSIC TRAILHEADS </a>
+	</div>
 </div>
